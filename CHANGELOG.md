@@ -1,5 +1,26 @@
 # Historia zmian - LukiQuizEngine
 
+## 2.2.1 - Premium UI Update (STABLE)
+
+Wersja 2.2.1 wprowadza gruntowną przebudowę interfejsu panelu
+operatorskiego, poprawia ergonomię obsługi quizów, czytelność
+wyników oraz responsywność interfejsu.
+
+Aktualizacja zachowuje pełną zgodność wersji protokołu
+z silnikiem 2.2.0 i nie wymaga ponownego importowania
+kodu C# do Streamer.bot.
+- **Nowy wygląd panelu** - przeprojektowano interfejs PROSTY i ADVANCED, wprowadzając nowoczesną ciemną stylistykę, fioletowe akcenty oraz boczną nawigację z ikonami.
+- **Usprawniony widok LIVE** - bardziej kompaktowy układ, czytelniejszy timer, licznik głosów oraz lepsze rozmieszczenie przycisków sterowania rundą.
+- **Prezentacja odpowiedzi** - responsywny, wielokolumnowy układ ułatwiający obsługę rund zawierających do 12 odpowiedzi.
+- **Wizualizacja punktacji** - zielone podświetlenie poprawnych odpowiedzi oraz pomarańczowe podświetlenie odpowiedzi częściowych i sąsiednich, również po przetasowaniu odpowiedzi.
+- **Ujawnianie wyników** - ujednolicono wygląd okna ujawniania odpowiedzi i konfiguracji punktacji w trybach PROSTY oraz ADVANCED.
+- **Responsywność i czytelność** - poprawiono skalowanie interfejsu, wyświetlanie długich tekstów, kontrast, formularze, tabele oraz okna dialogowe.
+- **Obsługa klawiatury** - poprawiono nawigację klawiszami Tab i Shift+Tab oraz naprawiono utratę fokusu podczas filtrowania głosujących.
+- **Optymalizacja interfejsu** - uproszczono wybrane style CSS, ograniczono zbędne efekty graficzne i poprawiono wykorzystanie przestrzeni ekranu.
+- Zachowano klasyczny wygląd trybu LEGACY oraz PROSTY jako domyślny tryb panelu.
+
+**Aktualizacja Premium UI obejmuje wyłącznie plik panel.html. Nie wymaga ponownego importowania silnika do Streamer.bot, zmiany konfiguracji OBS ani migracji danych.**
+
 ## 2.2.0 - Quality of Life & Competitive Update (STABLE)
 
 Wersja 2.2.0 rozszerza LukiQuizEngine o nowe narzędzia do prowadzenia quizów, opcjonalny system rywalizacji, dodatkową personalizację komend Twitch oraz usprawnienia interfejsu.
