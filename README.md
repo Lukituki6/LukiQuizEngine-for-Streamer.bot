@@ -5,7 +5,7 @@
 
 # LukiQuizEngine for Streamer.bot
 
-**Aktualne wydanie: v2.2.0 STABLE**
+**Aktualne wydanie: v2.2.1 STABLE**
 
 **🌐 Język / Language:** [🇵🇱 Polski](README.md) | [🇬🇧 English](README_EN.md)
 
